@@ -1,0 +1,118 @@
+
+    /* Reset and pure black stage */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      background-color: #000000;
+      color: #f5f5f7;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", sans-serif;
+      overflow: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Fullscreen GPU-composited scenes */
+    .scene {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transform: translate3d(0, 0, 0);
+      will-change: opacity, transform;
+    }
+
+    /* Scene 1: Smooth Apple-style cursive "hello" SVG */
+    .hello-svg {
+      width: min(82vw, 680px);
+      height: auto;
+      overflow: visible;
+    }
+
+    .stroke-path {
+      fill: none;
+      stroke: url(#rainbowGrad);
+      stroke-width: 12.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      will-change: stroke-dashoffset;
+    }
+
+    /* Vibrant multi-color rainbow gradient text (zero-lag GPU background-clip) */
+    .rainbow-text {
+      background: linear-gradient(90deg, #38bdf8 0%, #818cf8 25%, #f472b6 50%, #fb923c 75%, #facc15 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    /* Scene 2: Chinese greeting */
+    .chinese-word {
+      font-family: "Noto Sans SC", "Inter", sans-serif;
+      font-size: clamp(4rem, 13vw, 8.8rem);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      transform: translate3d(0, 12px, 0) scale(0.95);
+      will-change: opacity, transform;
+    }
+
+    /* Scene 3: Swedish greeting */
+    .swedish-word {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", sans-serif;
+      font-size: clamp(4.2rem, 14vw, 9.2rem);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      transform: translate3d(0, 12px, 0) scale(0.95);
+      will-change: opacity, transform;
+    }
+
+    /* Scene 4: Finale elements */
+    .finale-item {
+      opacity: 0;
+      transform: translate3d(0, 14px, 0);
+      will-change: opacity, transform;
+    }
+
+    /* Minimal auto-fading bottom control bar */
+    .control-bar {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translate3d(-50%, 0, 0);
+      z-index: 30;
+      opacity: 0.25;
+      transition: opacity 0.35s ease, border-color 0.25s ease;
+    }
+
+    .control-bar:hover,
+    .control-bar.visible {
+      opacity: 1;
+      border-color: rgba(255, 255, 255, 0.28);
+    }
+
+    /* Ultra-thin GPU progress bar */
+    .progress-fill {
+      transform-origin: left center;
+      transform: scaleX(0);
+      will-change: transform;
+    }
+  
+    [hidden] { display: none !important; }
+    #intro { position: fixed; inset: 0; z-index: 10; background: #000; transition: opacity .8s; }
+    #intro.done { opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .8s, visibility 0s .8s; }
+    #trailer { position: fixed; inset: 0; display: flex; flex-direction: column; background: #000; }
+    #video { flex: 1; min-height: 0; width: 100%; object-fit: contain; }
+    .actions, #end-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; align-items: center; }
+    .actions { min-height: 88px; padding: 16px; }
+    .actions button, .actions a { font: 600 15px Inter, sans-serif; color: #ffe7a3; background: transparent; border: 1px solid #b8902f; border-radius: 4px; padding: 12px 26px; cursor: pointer; text-decoration: none; }
+    .actions a.primary { background: #e7b84b; color: #000; }
+    .actions :focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
