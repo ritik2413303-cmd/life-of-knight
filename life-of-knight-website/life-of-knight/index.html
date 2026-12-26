@@ -4,9 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Life of Knight — Intro</title>
-  <!-- Load Tailwind CSS for responsive layout & clean utility classes -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Load clean typography for English & Hindi -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Noto+Sans+SC:wght@500;600&display=swap" rel="stylesheet" />
@@ -15,11 +13,7 @@
 <body class="bg-black text-[#f5f5f7] select-none">
 
   <div id="intro">
-
-    <!-- Main Fullscreen Stage -->
     <main class="relative w-full h-screen flex items-center justify-center bg-black px-4" aria-label="Life of Knight Intro">
-
-      <!-- Shared SVG Rainbow Gradient Definition -->
       <svg width="0" height="0" style="position:absolute" aria-hidden="true">
         <defs>
           <linearGradient id="rainbowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -32,7 +26,6 @@
         </defs>
       </svg>
 
-      <!-- 0s to 4.0s: Smooth cursive handwritten stroke-drawing of "hello" -->
       <section id="scene-hello" class="scene" aria-label="hello">
         <svg class="hello-svg" viewBox="0 0 600 180">
           <path
@@ -59,49 +52,63 @@
         </svg>
       </section>
 
-      <!-- 4.0s to 7.0s: Vibrant Rainbow Chinese greeting "你好" -->
       <section id="scene-chinese" class="scene" aria-label="你好">
         <div id="chinese-word" class="chinese-word rainbow-text">你好</div>
       </section>
 
-      <!-- 7.0s to 10.0s: Vibrant Rainbow Swedish greeting "Hej" -->
       <section id="scene-swedish" class="scene" aria-label="Hej">
         <div id="swedish-word" class="swedish-word rainbow-text">Hej</div>
       </section>
 
-      <!-- 10.0s to 15.0s: Clean Finale ("Welcome to" / "LIFE OF KNIGHT" / "GAME") -->
       <section id="scene-finale" class="scene px-6 text-center" aria-label="Welcome to Life of Knight Game">
-        <p
-          id="welcome-line"
-          class="finale-item text-xs sm:text-sm md:text-base font-light uppercase tracking-[0.38em] pl-[0.38em] text-zinc-400 mb-3 sm:mb-4"
-        >
+        <p id="welcome-line" class="finale-item text-xs sm:text-sm md:text-base font-light uppercase tracking-[0.38em] pl-[0.38em] text-zinc-400 mb-3 sm:mb-4">
           Welcome to
         </p>
-        <h1
-          id="title-line"
-          class="finale-item rainbow-text text-3xl sm:text-5xl md:text-7xl font-bold tracking-[0.12em] pl-[0.12em] leading-tight"
-        >
+        <h1 id="title-line" class="finale-item rainbow-text text-3xl sm:text-5xl md:text-7xl font-bold tracking-[0.12em] pl-[0.12em] leading-tight">
           LIFE OF KNIGHT
         </h1>
-        <p
-          id="game-line"
-          class="finale-item text-xs sm:text-sm md:text-base font-normal uppercase tracking-[0.65em] pl-[0.65em] text-zinc-400 mt-3 sm:mt-4"
-        >
+        <p id="game-line" class="finale-item text-xs sm:text-sm md:text-base font-normal uppercase tracking-[0.65em] pl-[0.65em] text-zinc-400 mt-3 sm:mt-4">
           GAME
         </p>
       </section>
-
     </main>
-
-    <!-- Ultra-thin Bottom Progress Line -->
-    <div class="fixed bottom-0 left-0 w-full h-[2px] bg-white/10 z-40">
-      <div id="progress-fill" class="progress-fill w-full h-full bg-[#f5f5f7]"></div>
-    </div>
-
   </div>
 
   <section id="trailer" hidden>
     <video id="video" src="videos/trailer.mp4" playsinline preload="auto"></video>
+  </section>
+
+  <section id="prebook-surface" hidden class="min-h-screen w-full bg-black text-[#f5f5f7] flex items-center justify-center px-6 py-12">
+    <div class="max-w-2xl w-full rounded-3xl border border-white/15 bg-zinc-950/90 p-8 sm:p-10 text-center space-y-6">
+      <p class="text-xs uppercase tracking-[0.35em] text-zinc-400">Dark Fantasy Action RPG</p>
+      <h2 class="rainbow-text text-3xl sm:text-5xl font-bold tracking-[0.08em]">LIFE OF KNIGHT</h2>
+      <p class="text-sm sm:text-base text-zinc-300 leading-relaxed">
+        Step into a fallen realm of ruined citadels, ash-covered roads, and relentless steel. After the trailer, reserve your pre-booking spot to unlock launch updates and early access details.
+      </p>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-left text-xs text-zinc-300 pt-2">
+        <div class="rounded-2xl border border-white/10 bg-black/60 p-4">
+          <div class="font-semibold text-white mb-1">Atmospheric World</div>
+          <div>Moody dark-fantasy environments and cinematic framing.</div>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-black/60 p-4">
+          <div class="font-semibold text-white mb-1">Early Access</div>
+          <div>Priority announcements and release perks for pre-bookers.</div>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-black/60 p-4">
+          <div class="font-semibold text-white mb-1">Direct Checkout</div>
+          <div>Jump straight to the pre-booking portal in one click.</div>
+        </div>
+      </div>
+      <div class="pt-2">
+        <a
+          id="prebook-btn"
+          href="https://darkfantasygamepurchase.vercel.app"
+          class="inline-flex items-center justify-center rounded-full bg-white text-black px-8 py-3.5 text-sm font-semibold tracking-wide hover:bg-zinc-200 transition"
+        >
+          Click for Pre-Book
+        </a>
+      </div>
+    </div>
   </section>
 
   <script src="js/intro.js"></script>
