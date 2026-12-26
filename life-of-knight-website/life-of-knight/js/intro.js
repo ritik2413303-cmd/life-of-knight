@@ -1,7 +1,6 @@
 (function () {
   const TOTAL_MS = 15000;
 
-  // DOM elements
   const sceneHello = document.getElementById("scene-hello");
   const helloPath = document.getElementById("hello-path");
   const sceneChinese = document.getElementById("scene-chinese");
@@ -13,12 +12,10 @@
   const titleLine = document.getElementById("title-line");
   const gameLine = document.getElementById("game-line");
 
-  // Measure SVG path length once for zero-lag dashoffset animation
   const helloLength = helloPath.getTotalLength();
   helloPath.style.strokeDasharray = String(helloLength);
   helloPath.style.strokeDashoffset = String(helloLength);
 
-  // Easing utilities
   function clamp01(v) {
     return v < 0 ? 0 : v > 1 ? 1 : v;
   }
@@ -32,19 +29,16 @@
   }
 
   function renderAt(t) {
-    // 1) 0s - 4.0s: Cursive rainbow "hello" stroke-drawing
     if (t <= 4000) {
       const fadeIn = clamp01(t / 280);
       const fadeOut = t >= 3450 ? 1 - clamp01((t - 3450) / 550) : 1;
       sceneHello.style.opacity = String(fadeIn * fadeOut);
-
       const drawProgress = easeInOutCubic(clamp01((t - 120) / 2800));
       helloPath.style.strokeDashoffset = String(helloLength * (1 - drawProgress));
     } else {
       sceneHello.style.opacity = "0";
     }
 
-    // 2) 4.0s - 7.0s: Rainbow Chinese "你好" smooth scale/fade
     if (t >= 3900 && t <= 7100) {
       const fadeIn = easeOutQuart(clamp01((t - 4000) / 800));
       const fadeOut = t >= 6350 ? 1 - clamp01((t - 6350) / 650) : 1;
@@ -55,7 +49,6 @@
       sceneChinese.style.opacity = "0";
     }
 
-    // 3) 7.0s - 10.0s: Rainbow Swedish "Hej" smooth scale/fade
     if (t >= 6900 && t <= 10100) {
       const fadeIn = easeOutQuart(clamp01((t - 7000) / 800));
       const fadeOut = t >= 9350 ? 1 - clamp01((t - 9350) / 650) : 1;
@@ -66,10 +59,8 @@
       sceneSwedish.style.opacity = "0";
     }
 
-    // 4) 10.0s - 15.0s: Finale ("Welcome to" / rainbow "LIFE OF KNIGHT" / "GAME")
     if (t >= 9900) {
       sceneFinale.style.opacity = "1";
-
       const wP = easeOutQuart(clamp01((t - 10100) / 850));
       welcomeLine.style.opacity = String(wP);
       welcomeLine.style.transform = `translate3d(0, ${(1 - wP) * 14}px, 0)`;
