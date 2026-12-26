@@ -78,32 +78,44 @@
     <video id="video" src="videos/trailer.mp4" playsinline preload="auto"></video>
   </section>
 
-  <section id="prebook-surface" hidden class="min-h-screen w-full bg-black text-[#f5f5f7] flex items-center justify-center px-6 py-12">
-    <div class="max-w-2xl w-full rounded-3xl border border-white/15 bg-zinc-950/90 p-8 sm:p-10 text-center space-y-6">
-      <p class="text-xs uppercase tracking-[0.35em] text-zinc-400">Dark Fantasy Action RPG</p>
-      <h2 class="rainbow-text text-3xl sm:text-5xl font-bold tracking-[0.08em]">LIFE OF KNIGHT</h2>
-      <p class="text-sm sm:text-base text-zinc-300 leading-relaxed">
-        Step into a fallen realm of ruined citadels, ash-covered roads, and relentless steel. After the trailer, reserve your pre-booking spot to unlock launch updates and early access details.
+    <section id="prebook-surface" hidden class="luxury-stage min-h-screen w-full text-[#f5f5f7] flex items-center justify-center px-5 py-12 relative overflow-hidden">
+    <div class="luxury-orb luxury-orb-left" aria-hidden="true"></div>
+    <div class="luxury-orb luxury-orb-right" aria-hidden="true"></div>
+    <div class="luxury-grid-overlay" aria-hidden="true"></div>
+
+    <div class="luxury-card relative z-10 max-w-2xl w-full rounded-[28px] p-8 sm:p-11 text-center space-y-6">
+      <div class="inline-flex items-center gap-2 rounded-full border border-amber-300/30 bg-amber-400/10 px-4 py-1.5 text-[11px] uppercase tracking-[0.32em] text-amber-200">
+        <span>Collector Edition</span>
+        <span class="opacity-60">•</span>
+        <span>Dark Fantasy Action RPG</span>
+      </div>
+
+      <h2 class="rainbow-text text-3xl sm:text-5xl font-bold tracking-[0.12em]">LIFE OF KNIGHT</h2>
+
+      <p class="text-sm sm:text-base text-zinc-200/90 leading-relaxed max-w-xl mx-auto">
+        Step into a fallen realm of ruined citadels, ash-covered roads, and relentless steel. Reserve your pre-booking pass for priority launch updates and early access perks.
       </p>
-      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-left text-xs text-zinc-300 pt-2">
-        <div class="rounded-2xl border border-white/10 bg-black/60 p-4">
-          <div class="font-semibold text-white mb-1">Atmospheric World</div>
-          <div>Moody dark-fantasy environments and cinematic framing.</div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 text-left text-xs text-zinc-200 pt-2">
+        <div class="luxury-tile rounded-2xl p-4">
+          <div class="font-semibold text-amber-200 mb-1 tracking-wide">Atmospheric World</div>
+          <div class="text-zinc-300/90 leading-relaxed">Moody dark-fantasy realms with cinema-grade lighting.</div>
         </div>
-        <div class="rounded-2xl border border-white/10 bg-black/60 p-4">
-          <div class="font-semibold text-white mb-1">Early Access</div>
-          <div>Priority announcements and release perks for pre-bookers.</div>
+        <div class="luxury-tile rounded-2xl p-4">
+          <div class="font-semibold text-amber-200 mb-1 tracking-wide">Early Access</div>
+          <div class="text-zinc-300/90 leading-relaxed">Priority drops and exclusive pre-order privileges.</div>
         </div>
-        <div class="rounded-2xl border border-white/10 bg-black/60 p-4">
-          <div class="font-semibold text-white mb-1">Direct Checkout</div>
-          <div>Jump straight to the pre-booking portal in one click.</div>
+        <div class="luxury-tile rounded-2xl p-4">
+          <div class="font-semibold text-amber-200 mb-1 tracking-wide">Direct Checkout</div>
+          <div class="text-zinc-300/90 leading-relaxed">Instant entry to the official pre-booking desk.</div>
         </div>
       </div>
-      <div class="pt-2">
+
+      <div class="pt-3">
         <a
           id="prebook-btn"
           href="https://darkfantasygamepurchase.vercel.app"
-          class="inline-flex items-center justify-center rounded-full bg-white text-black px-8 py-3.5 text-sm font-semibold tracking-wide hover:bg-zinc-200 transition"
+          class="luxury-cta inline-flex items-center justify-center rounded-full px-10 py-4 text-sm font-bold uppercase tracking-[0.2em]"
         >
           Click for Pre-Book
         </a>
