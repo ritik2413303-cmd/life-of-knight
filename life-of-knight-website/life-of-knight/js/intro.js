@@ -12,7 +12,6 @@
   const welcomeLine = document.getElementById("welcome-line");
   const titleLine = document.getElementById("title-line");
   const gameLine = document.getElementById("game-line");
-  const progressFill = document.getElementById("progress-fill");
 
   // Measure SVG path length once for zero-lag dashoffset animation
   const helloLength = helloPath.getTotalLength();
@@ -32,15 +31,7 @@
     return 1 - Math.pow(1 - p, 4);
   }
 
-  /**
-   * Render exact visual state at elapsed timestamp `t` (in ms)
-   * Strictly uses GPU-composited opacity, transform, and stroke-dashoffset.
-   */
   function renderAt(t) {
-    if (progressFill) {
-      progressFill.style.transform = `scaleX(${clamp01(t / TOTAL_MS)})`;
-    }
-
     // 1) 0s - 4.0s: Cursive rainbow "hello" stroke-drawing
     if (t <= 4000) {
       const fadeIn = clamp01(t / 280);
