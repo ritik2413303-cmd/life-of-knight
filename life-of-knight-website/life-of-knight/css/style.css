@@ -119,3 +119,25 @@ body {
   transform: translateY(-2px);
   box-shadow: 0 14px 36px rgba(245, 158, 11, 0.5);
 }
+
+body.prebook-active {
+  overflow-y: auto !important;
+  height: auto !important;
+  min-height: 100vh;
+}
+
+#prebook-surface {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  overflow-y: auto !important;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  z-index: 60;
+}
+
+#prebook-surface[hidden] {
+  display: none !important;
+}
+
