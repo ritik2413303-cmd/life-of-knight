@@ -11,6 +11,7 @@ function showPrebookSurface() {
   if (video) {
     video.pause();
   }
+  document.body.classList.add('prebook-active');
   if (prebookSurface) {
     prebookSurface.hidden = false;
     prebookSurface.style.display = 'flex';
