@@ -16,145 +16,92 @@
 
   <div id="intro">
 
-  <!-- Main Fullscreen Stage -->
-  <main class="relative w-full h-screen flex items-center justify-center bg-black px-4" aria-label="Life of Knight Intro">
+    <!-- Main Fullscreen Stage -->
+    <main class="relative w-full h-screen flex items-center justify-center bg-black px-4" aria-label="Life of Knight Intro">
 
-    <!-- Shared SVG Rainbow Gradient Definition -->
-    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-      <defs>
-        <linearGradient id="rainbowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" stop-color="#38bdf8" />
-          <stop offset="25%" stop-color="#818cf8" />
-          <stop offset="50%" stop-color="#f472b6" />
-          <stop offset="75%" stop-color="#fb923c" />
-          <stop offset="100%" stop-color="#facc15" />
-        </linearGradient>
-      </defs>
-    </svg>
-
-    <!-- 0s to 4.0s: Smooth cursive handwritten stroke-drawing of "hello" -->
-    <section id="scene-hello" class="scene" aria-label="hello">
-      <svg class="hello-svg" viewBox="0 0 600 180">
-        <path
-          id="hello-path"
-          class="stroke-path"
-          d="M95 135
-             C115 70, 145 25, 155 25
-             C163 25, 145 100, 132 135
-             C150 98, 178 82, 188 94
-             C196 105, 176 136, 198 136
-             C216 136, 232 112, 230 98
-             C228 88, 214 95, 215 114
-             C216 132, 235 138, 256 122
-             C282 102, 315 55, 322 26
-             C325 16, 305 78, 294 126
-             C290 142, 312 140, 336 116
-             C355 96, 372 58, 378 26
-             C381 15, 362 82, 352 128
-             C349 142, 372 138, 392 114
-             C405 98, 424 92, 434 106
-             C444 120, 430 138, 412 138
-             C396 138, 390 122, 398 106"
-        />
+      <!-- Shared SVG Rainbow Gradient Definition -->
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+          <linearGradient id="rainbowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#38bdf8" />
+            <stop offset="25%" stop-color="#818cf8" />
+            <stop offset="50%" stop-color="#f472b6" />
+            <stop offset="75%" stop-color="#fb923c" />
+            <stop offset="100%" stop-color="#facc15" />
+          </linearGradient>
+        </defs>
       </svg>
-    </section>
 
-    <!-- 4.0s to 7.0s: Vibrant Rainbow Chinese greeting "你好" -->
-    <section id="scene-chinese" class="scene" aria-label="你好">
-      <div id="chinese-word" class="chinese-word rainbow-text">你好</div>
-    </section>
+      <!-- 0s to 4.0s: Smooth cursive handwritten stroke-drawing of "hello" -->
+      <section id="scene-hello" class="scene" aria-label="hello">
+        <svg class="hello-svg" viewBox="0 0 600 180">
+          <path
+            id="hello-path"
+            class="stroke-path"
+            d="M95 135
+               C115 70, 145 25, 155 25
+               C163 25, 145 100, 132 135
+               C150 98, 178 82, 188 94
+               C196 105, 176 136, 198 136
+               C216 136, 232 112, 230 98
+               C228 88, 214 95, 215 114
+               C216 132, 235 138, 256 122
+               C282 102, 315 55, 322 26
+               C325 16, 305 78, 294 126
+               C290 142, 312 140, 336 116
+               C355 96, 372 58, 378 26
+               C381 15, 362 82, 352 128
+               C349 142, 372 138, 392 114
+               C405 98, 424 92, 434 106
+               C444 120, 430 138, 412 138
+               C396 138, 390 122, 398 106"
+          />
+        </svg>
+      </section>
 
-    <!-- 7.0s to 10.0s: Vibrant Rainbow Swedish greeting "Hej" -->
-    <section id="scene-swedish" class="scene" aria-label="Hej">
-      <div id="swedish-word" class="swedish-word rainbow-text">Hej</div>
-    </section>
+      <!-- 4.0s to 7.0s: Vibrant Rainbow Chinese greeting "你好" -->
+      <section id="scene-chinese" class="scene" aria-label="你好">
+        <div id="chinese-word" class="chinese-word rainbow-text">你好</div>
+      </section>
 
-    <!-- 10.0s to 15.0s: Clean Finale ("Welcome to" / "LIFE OF KNIGHT" / "GAME") -->
-    <section id="scene-finale" class="scene px-6 text-center" aria-label="Welcome to Life of Knight Game">
-      <p
-        id="welcome-line"
-        class="finale-item text-xs sm:text-sm md:text-base font-light uppercase tracking-[0.38em] pl-[0.38em] text-zinc-400 mb-3 sm:mb-4"
-      >
-        Welcome to
-      </p>
-      <h1
-        id="title-line"
-        class="finale-item rainbow-text text-3xl sm:text-5xl md:text-7xl font-bold tracking-[0.12em] pl-[0.12em] leading-tight"
-      >
-        LIFE OF KNIGHT
-      </h1>
-      <p
-        id="game-line"
-        class="finale-item text-xs sm:text-sm md:text-base font-normal uppercase tracking-[0.65em] pl-[0.65em] text-zinc-400 mt-3 sm:mt-4"
-      >
-        GAME
-      </p>
-    </section>
+      <!-- 7.0s to 10.0s: Vibrant Rainbow Swedish greeting "Hej" -->
+      <section id="scene-swedish" class="scene" aria-label="Hej">
+        <div id="swedish-word" class="swedish-word rainbow-text">Hej</div>
+      </section>
 
-  </main>
+      <!-- 10.0s to 15.0s: Clean Finale ("Welcome to" / "LIFE OF KNIGHT" / "GAME") -->
+      <section id="scene-finale" class="scene px-6 text-center" aria-label="Welcome to Life of Knight Game">
+        <p
+          id="welcome-line"
+          class="finale-item text-xs sm:text-sm md:text-base font-light uppercase tracking-[0.38em] pl-[0.38em] text-zinc-400 mb-3 sm:mb-4"
+        >
+          Welcome to
+        </p>
+        <h1
+          id="title-line"
+          class="finale-item rainbow-text text-3xl sm:text-5xl md:text-7xl font-bold tracking-[0.12em] pl-[0.12em] leading-tight"
+        >
+          LIFE OF KNIGHT
+        </h1>
+        <p
+          id="game-line"
+          class="finale-item text-xs sm:text-sm md:text-base font-normal uppercase tracking-[0.65em] pl-[0.65em] text-zinc-400 mt-3 sm:mt-4"
+        >
+          GAME
+        </p>
+      </section>
 
-  <!-- Minimal Auto-Fading Bottom Control Bar -->
-  <div
-    id="control-bar"
-    class="control-bar flex items-center gap-1 sm:gap-2 px-2 py-1.5 rounded-full border border-white/15 bg-zinc-900/90"
-    role="group"
-    aria-label="Intro controls"
-  >
-    <button
-      id="replay-btn"
-      type="button"
-      class="inline-flex items-center gap-1.5 px-3 sm:px-4 py-2 rounded-full text-[11px] sm:text-xs font-medium tracking-wider uppercase text-zinc-200 hover:text-white hover:bg-white/10 transition-colors cursor-pointer"
-    >
-      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
-        <path d="M3 3v5h5" />
-      </svg>
-      <span>Replay Intro</span>
-    </button>
+    </main>
 
-    <button
-      id="pause-btn"
-      type="button"
-      class="inline-flex items-center gap-1.5 px-3 sm:px-4 py-2 rounded-full text-[11px] sm:text-xs font-medium tracking-wider uppercase text-zinc-200 hover:text-white hover:bg-white/10 transition-colors cursor-pointer"
-    >
-      <svg id="pause-icon" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="6" y="4" width="4" height="16" />
-        <rect x="14" y="4" width="4" height="16" />
-      </svg>
-      <span id="pause-label">Pause</span>
-    </button>
-
-    <button
-      id="skip-btn"
-      type="button"
-      class="inline-flex items-center gap-1.5 px-3 sm:px-4 py-2 rounded-full text-[11px] sm:text-xs font-medium tracking-wider uppercase text-zinc-200 hover:text-white hover:bg-white/10 transition-colors cursor-pointer"
-    >
-      <span>Skip Intro</span>
-      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <polygon points="5 4 15 12 5 20 5 4" />
-        <line x1="19" y1="5" x2="19" y2="19" />
-      </svg>
-    </button>
-  </div>
-
-  <!-- Ultra-thin Bottom Progress Line -->
-  <div class="fixed bottom-0 left-0 w-full h-[2px] bg-white/10 z-40">
-    <div id="progress-fill" class="progress-fill w-full h-full bg-[#f5f5f7]"></div>
-  </div>
+    <!-- Ultra-thin Bottom Progress Line -->
+    <div class="fixed bottom-0 left-0 w-full h-[2px] bg-white/10 z-40">
+      <div id="progress-fill" class="progress-fill w-full h-full bg-[#f5f5f7]"></div>
+    </div>
 
   </div>
 
   <section id="trailer" hidden>
     <video id="video" src="videos/trailer.mp4" playsinline preload="auto"></video>
-    <div class="actions">
-      <button id="sound" type="button" hidden>Turn sound on</button>
-      <button id="skip-video" type="button">Skip video</button>
-      <div id="end-actions" hidden>
-        <!-- अपनी दूसरी वेबसाइट का लिंक नीचे href में डालें -->
-        <a class="primary" href="https://example.com">Enter website</a>
-        <button id="again" type="button">Watch again</button>
-      </div>
-    </div>
   </section>
 
   <script src="js/intro.js"></script>
