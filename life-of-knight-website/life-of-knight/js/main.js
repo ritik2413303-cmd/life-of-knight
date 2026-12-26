@@ -1,4 +1,4 @@
-const intro = document.getElementById('intro');
+ const intro = document.getElementById('intro');
 const trailer = document.getElementById('trailer');
 const video = document.getElementById('video');
 const prebookSurface = document.getElementById('prebook-surface');
@@ -31,7 +31,6 @@ function playVideo() {
 
   video.muted = false;
   video.play().catch(() => {
-    // Browsers often block unmuted autoplay until a user gesture occurs
     video.muted = true;
     video.play().catch(() => {
       showPrebookSurface();
@@ -44,11 +43,16 @@ function playVideo() {
 
 window.showTrailer = function () {
   if (!trailer || !trailer.hidden) return;
-  trailer.hidden = false;
   if (intro) {
     intro.classList.add('done');
     intro.style.display = 'none';
   }
+  if (prebookSurface) {
+    prebookSurface.hidden = true;
+    prebookSurface.style.display = 'none';
+  }
+  trailer.hidden = false;
+  trailer.style.display = 'flex';
   playVideo();
 };
 
