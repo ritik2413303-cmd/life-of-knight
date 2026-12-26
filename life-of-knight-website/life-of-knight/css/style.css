@@ -87,3 +87,78 @@ body {
 #prebook-surface[hidden] {
   display: none !important;
 }
+
+/* === Luxury Pre-Book Surface Makeover === */
+.luxury-stage {
+  background:
+    radial-gradient(circle at 18% 20%, rgba(245, 158, 11, 0.22), transparent 42%),
+    radial-gradient(circle at 84% 78%, rgba(168, 85, 247, 0.2), transparent 45%),
+    linear-gradient(145deg, #07070c 0%, #11101d 48%, #09080d 100%);
+}
+
+.luxury-orb {
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  border-radius: 9999px;
+  filter: blur(110px);
+  pointer-events: none;
+  opacity: 0.45;
+}
+
+.luxury-orb-left {
+  top: -120px;
+  left: -110px;
+  background: #d97706;
+}
+
+.luxury-orb-right {
+  bottom: -140px;
+  right: -120px;
+  background: #7c3aed;
+}
+
+.luxury-grid-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(circle at center, #000 35%, transparent 85%);
+}
+
+.luxury-card {
+  background: linear-gradient(160deg, rgba(24, 22, 36, 0.86), rgba(10, 10, 16, 0.92));
+  border: 1px solid rgba(251, 191, 36, 0.28);
+  box-shadow:
+    0 28px 90px rgba(0, 0, 0, 0.78),
+    0 0 0 1px rgba(255, 255, 255, 0.05) inset,
+    0 0 60px rgba(245, 158, 11, 0.12);
+  backdrop-filter: blur(18px);
+}
+
+.luxury-tile {
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.luxury-cta {
+  position: relative;
+  color: #140e04;
+  background: linear-gradient(115deg, #fde68a 0%, #f59e0b 45%, #fef3c7 52%, #d97706 100%);
+  background-size: 220% 100%;
+  box-shadow:
+    0 12px 34px rgba(245, 158, 11, 0.35),
+    0 0 0 1px rgba(254, 243, 199, 0.55) inset;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-position 0.5s ease;
+}
+
+.luxury-cta:hover {
+  transform: translateY(-2px) scale(1.02);
+  background-position: 100% 0;
+  box-shadow:
+    0 18px 44px rgba(245, 158, 11, 0.52),
+    0 0 0 1px rgba(255, 255, 255, 0.8) inset;
+}
